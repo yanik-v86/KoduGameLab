@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Cab</AssemblyName>
+    <RootNamespace>Cab</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../../../main/Cab/Cabinet.cs" />
+    <Compile Include="../../../main/Cab/Compressor.cs" />
+    <Compile Include="../../../main/Cab/CompressorHelper.cs" />
+    <Compile Include="../../../main/Cab/Rtl.cs" />
+    <Compile Include="../../../main/Cab/Decompressor.cs" />
+    <Compile Include="../../../main/Cab/Util.cs" />
+    <Compile Include="Win32Linux.cs" />
+  </ItemGroup>
+
+</Project>

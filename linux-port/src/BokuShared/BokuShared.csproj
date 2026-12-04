@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>BokuShared</AssemblyName>
+    <RootNamespace>BokuShared</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../../../main/BokuShared/Auth.cs" />
+    <Compile Include="../../../main/BokuShared/CmdLine.cs" />
+    <Compile Include="../../../main/BokuShared/Common.cs" />
+    <Compile Include="../../../main/BokuShared/Compression.cs" />
+    <Compile Include="../../../main/BokuShared/StorageHelper.cs" />
+    <Compile Include="../../../main/BokuShared/Wire.cs" />
+    <Compile Include="../../../main/BokuShared/XmlData.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BokuShared/BokuShared.csproj" />
+    <Project Path="src/BokuSrvShared/BokuSrvShared.csproj" />
+    <Project Path="src/Cab/Cab.csproj" />
+    <Project Path="src/Boku.Game/Boku.Game.csproj" />
+    <Project Path="src/Boku.Core/Boku.Core.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Boku.Core</AssemblyName>
+    <RootNamespace>Boku</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Base\ArbitraryComparable.cs" />
+    <Compile Include="Base\AsyncCallback.cs" />
+    <Compile Include="Base\AsyncResult.cs" />
+    <Compile Include="Base\Classification.Colors.cs" />
+    <Compile Include="Base\ScoreVisibility.cs" />
+    <Compile Include="XnaCompat\Color.cs" />
+    <Compile Include="XnaCompat\GameTime.cs" />
+    <Compile Include="XnaCompat\Matrix.cs" />
+    <Compile Include="XnaCompat\Vector3.cs" />
+  </ItemGroup>
+
+</Project>
